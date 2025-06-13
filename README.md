@@ -7,6 +7,8 @@
   - [Technologies Used](#technologies-used)
   - [Installation](#installation)
   - [Usage](#usage)
+  - [Admin Login Page Setup](#admin-login-page-setup)
+  - [Database Connection](#database-connection)
   - [Scripts](#scripts)
   - [License](#license)
 
@@ -47,6 +49,23 @@ This project is a backend setup for an e-commerce application. It includes essen
    npm run server
    ```
 2. The server will run at `http://localhost:5000`.
+
+---
+
+## Admin Login Page Setup
+1. Use the bcrypt generator to create hashed passwords for admin accounts:
+   [Bcrypt Generator](https://bcrypt-generator.com/)
+2. Add the generated hash to the `password` field in the `admins` collection in MongoDB.
+
+---
+
+## Database Connection
+1. Download and install MongoDB Community Edition:
+   [MongoDB Community Edition](https://www.mongodb.com/try/download/community)
+2. Start the MongoDB server and ensure the connection string in `.env` is correct:
+   ```properties
+   DB_URL=mongodb://127.0.0.1:27017/e-commerce
+   ```
 
 ---
 
