@@ -4,6 +4,7 @@ require('dotenv').config();
 const cors = require('cors');
 const bodyParser = require('body-parser');
 const cookieParser = require('cookie-parser');
+const { dbConnect } = require('./utiles/db');
 
 app.use(cors({
     origin : ['http://localhost:3000'],
@@ -19,4 +20,5 @@ app.get('/', (req, res) => {
   res.send('Hello, World! This is backend code.');
 });
 const port = process.env.PORT
+dbConnect()
 app.listen(port, () => console.log(`Server is running on port http://localhost:5000/ ${port}`));
