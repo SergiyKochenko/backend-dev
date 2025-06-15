@@ -9,6 +9,7 @@
   - [Usage](#usage)
   - [Admin Login Page Setup](#admin-login-page-setup)
   - [Database Connection](#database-connection)
+  - [Middleware and Routes Management](#middleware-and-routes-management)
   - [Scripts](#scripts)
   - [License](#license)
 
@@ -66,6 +67,19 @@ This project is a backend setup for an e-commerce application. It includes essen
    ```properties
    DB_URL=mongodb://127.0.0.1:27017/e-commerce
    ```
+
+---
+
+## Middleware and Routes Management
+1. **Middleware**:
+   - Middleware is used to handle authentication and other request processing tasks.
+   - The `authMiddleware` checks for a valid JWT token in cookies and attaches user information to the request object.
+   - File: `middlewares/authMiddleware.js`
+
+2. **Routes**:
+   - Routes define the API endpoints for the application.
+   - The `authRoutes` file includes endpoints for admin login and fetching user information.
+   - File: `routes/authRoutes.js`
 
 ---
 
