@@ -8,6 +8,7 @@
   - [Installation](#installation)
   - [Usage](#usage)
   - [Admin Login Page Setup](#admin-login-page-setup)
+  - [Seller Register and Login](#seller-register-and-login)
   - [Database Connection](#database-connection)
   - [Middleware and Routes Management](#middleware-and-routes-management)
   - [Scripts](#scripts)
@@ -57,6 +58,20 @@ This project is a backend setup for an e-commerce application. It includes essen
 1. Use the bcrypt generator to create hashed passwords for admin accounts:
    [Bcrypt Generator](https://bcrypt-generator.com/)
 2. Add the generated hash to the `password` field in the `admins` collection in MongoDB.
+
+---
+
+## Seller Register and Login
+
+1. **Seller Registration**:
+   - Endpoint: `POST /api/auth/seller-register`
+   - Body parameters: `name`, `email`, `password`
+   - Registers a new seller account.
+
+2. **Seller Login**:
+   - (If implemented) Endpoint: `POST /api/auth/seller-login`
+   - Body parameters: `email`, `password`
+   - Authenticates a seller and returns a JWT token.
 
 ---
 
