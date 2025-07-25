@@ -69,7 +69,7 @@ This project is a backend setup for an e-commerce application. It includes essen
    - Registers a new seller account.
 
 2. **Seller Login**:
-   - (If implemented) Endpoint: `POST /api/auth/seller-login`
+   - Endpoint: `POST /api/auth/seller-login`
    - Body parameters: `email`, `password`
    - Authenticates a seller and returns a JWT token.
 
