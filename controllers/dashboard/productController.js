@@ -121,6 +121,17 @@ class productController{
 
   // End Method 
 
+  product_image_update = async(req, res) => {
+    const form = formidable({ multiples: true })
+
+    form.parse(req, (err, field, files) => {
+        console.log(field)
+        console.log(files)
+    })
+  }
+  
+  // End Method 
+
 }
 
 module.exports = new productController()
