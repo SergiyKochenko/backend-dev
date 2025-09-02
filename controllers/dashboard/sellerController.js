@@ -41,17 +41,17 @@ class sellerController{
      seller_status_update = async (req, res) => {
         const {sellerId, status} = req.body
         try {
-            await sellerModel.findByIdAndUpdate(sellerId,{status})
+            await sellerModel.findByIdAndUpdate(sellerId, {status})
             const seller = await sellerModel.findById(sellerId)
-            responseReturn(res, 200,{ seller,  message: 'Seller Status Updated Successfully' })
+            responseReturn(res, 200, { seller,  message: 'Seller Status Updated Successfully' })
         } catch (error) {
-            responseReturn(res, 500,{ error: error.message })
+            responseReturn(res, 500, { error: error.message })
         }
     }
 
      // end method 
 
-     
+
 
 
 
